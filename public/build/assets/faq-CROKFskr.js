@@ -1,0 +1,1 @@
+document.querySelectorAll(`.b-faq`).forEach(e=>{let t=e.querySelectorAll(`.tab-check`);t.forEach(e=>{e.addEventListener(`change`,()=>{e.checked&&t.forEach(t=>{t!==e&&(t.checked=!1)})})})});

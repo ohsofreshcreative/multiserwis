@@ -1,3 +1,6 @@
+@if (!empty($block->preview))
+@include('blocks.previews.preview-hero')
+@else
 @php
 $sectionClass = '';
 $sectionClass .= $nomt ? ' !mt-0' : '';
@@ -172,3 +175,4 @@ if ($q->have_posts()) { $q->the_post(); $featured_post = get_post(); wp_reset_po
 	@endif
 
 </section>
+@endif

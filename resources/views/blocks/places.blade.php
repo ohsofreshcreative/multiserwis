@@ -1,3 +1,6 @@
+@if (!empty($block->preview))
+@include('blocks.previews.preview-places')
+@else
 <!--- places -->
 
 <section
@@ -61,3 +64,4 @@
 	</div>
 
 </section>
+@endif

@@ -1,3 +1,6 @@
+@if (!empty($block->preview))
+@include('blocks.previews.preview-cantors')
+@else
 @php
 $sectionClass = '';
 $sectionClass .= $flip ? ' order-flip' : '';
@@ -118,3 +121,4 @@ $cantor_locations[] = [
 
 	</div>
 </section>
+@endif

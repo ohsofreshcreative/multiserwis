@@ -1,6 +1,6 @@
 {
-  "_pagination-C7slC7h5.js": {
-    "file": "assets/pagination-C7slC7h5.js",
+  "_pagination-7ziw_gdN.js": {
+    "file": "assets/pagination-7ziw_gdN.js",
     "name": "pagination",
     "imports": [
       "resources/js/app.js"
@@ -18,7 +18,7 @@
     "src": "editor.deps.json"
   },
   "resources/css/app.css": {
-    "file": "assets/app-D4psnDWE.css",
+    "file": "assets/app-CjT8TedL.css",
     "name": "app",
     "names": [
       "app.css"
@@ -27,7 +27,7 @@
     "isEntry": true
   },
   "resources/css/editor.css": {
-    "file": "assets/editor-CfeLCjsW.css",
+    "file": "assets/editor-BlG149Cj.css",
     "name": "editor",
     "names": [
       "editor.css"
@@ -36,7 +36,7 @@
     "isEntry": true
   },
   "resources/js/app.js": {
-    "file": "assets/app-DdtplyUA.js",
+    "file": "assets/app-VB_JqUi0.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true,
@@ -51,7 +51,8 @@
       "resources/js/blocks/slides.js",
       "resources/js/blocks/slider.js",
       "resources/js/blocks/hero-sub.js",
-      "resources/js/blocks/currency-rates.js"
+      "resources/js/blocks/currency-rates.js",
+      "resources/js/blocks/faq.js"
     ]
   },
   "resources/js/blocks/cantors.js": {
@@ -66,13 +67,19 @@
     "src": "resources/js/blocks/currency-rates.js",
     "isDynamicEntry": true
   },
+  "resources/js/blocks/faq.js": {
+    "file": "assets/faq-CROKFskr.js",
+    "name": "faq",
+    "src": "resources/js/blocks/faq.js",
+    "isDynamicEntry": true
+  },
   "resources/js/blocks/help.js": {
-    "file": "assets/help-BHFGYTKp.js",
+    "file": "assets/help-pyumpvZ2.js",
     "name": "help",
     "src": "resources/js/blocks/help.js",
     "isDynamicEntry": true,
     "imports": [
-      "_pagination-C7slC7h5.js",
+      "_pagination-7ziw_gdN.js",
       "resources/js/app.js"
     ],
     "css": [
@@ -86,7 +93,7 @@
     "isDynamicEntry": true
   },
   "resources/js/blocks/places.js": {
-    "file": "assets/places-MGw1y_Lp.js",
+    "file": "assets/places-_JaaARjD.js",
     "name": "places",
     "src": "resources/js/blocks/places.js",
     "isDynamicEntry": true,
@@ -95,22 +102,22 @@
     ]
   },
   "resources/js/blocks/reviews.js": {
-    "file": "assets/reviews-CrdsbIC5.js",
+    "file": "assets/reviews-CpheDk1A.js",
     "name": "reviews",
     "src": "resources/js/blocks/reviews.js",
     "isDynamicEntry": true,
     "imports": [
-      "_pagination-C7slC7h5.js",
+      "_pagination-7ziw_gdN.js",
       "resources/js/app.js"
     ]
   },
   "resources/js/blocks/slider.js": {
-    "file": "assets/slider-BZTlnBOl.js",
+    "file": "assets/slider-CbAh9n01.js",
     "name": "slider",
     "src": "resources/js/blocks/slider.js",
     "isDynamicEntry": true,
     "imports": [
-      "_pagination-C7slC7h5.js",
+      "_pagination-7ziw_gdN.js",
       "resources/js/app.js"
     ],
     "css": [
@@ -118,22 +125,22 @@
     ]
   },
   "resources/js/blocks/slides.js": {
-    "file": "assets/slides-BX-QbbrU.js",
+    "file": "assets/slides-BScsIhMm.js",
     "name": "slides",
     "src": "resources/js/blocks/slides.js",
     "isDynamicEntry": true,
     "imports": [
-      "_pagination-C7slC7h5.js",
+      "_pagination-7ziw_gdN.js",
       "resources/js/app.js"
     ]
   },
   "resources/js/blocks/speakers.js": {
-    "file": "assets/speakers-CQ30PKdN.js",
+    "file": "assets/speakers-CNtVC270.js",
     "name": "speakers",
     "src": "resources/js/blocks/speakers.js",
     "isDynamicEntry": true,
     "imports": [
-      "_pagination-C7slC7h5.js",
+      "_pagination-7ziw_gdN.js",
       "resources/js/app.js"
     ]
   },
@@ -144,12 +151,12 @@
     "isDynamicEntry": true
   },
   "resources/js/blocks/team.js": {
-    "file": "assets/team-Dx9CAlM2.js",
+    "file": "assets/team-DXQhX-BJ.js",
     "name": "team",
     "src": "resources/js/blocks/team.js",
     "isDynamicEntry": true,
     "imports": [
-      "_pagination-C7slC7h5.js",
+      "_pagination-7ziw_gdN.js",
       "resources/js/app.js"
     ]
   },

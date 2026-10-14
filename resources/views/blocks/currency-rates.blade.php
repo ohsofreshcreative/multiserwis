@@ -1,3 +1,6 @@
+@if (!empty($block->preview))
+@include('blocks.previews.preview-currency-rates')
+@else
 @php
 $sectionClass = $nomt ? ' !mt-0' : '';
 $g = $g_rates;
@@ -106,3 +109,4 @@ $g = $g_rates;
 		@endif
 	</div>
 </section>
+@endif

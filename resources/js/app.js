@@ -26,6 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (document.querySelector('.b-slider')) import('./blocks/slider');
   if (document.querySelector('.b-hero-sub')) import('./blocks/hero-sub');
   if (document.querySelector('.b-currency-rates')) import('./blocks/currency-rates');
+  if (document.querySelector('.b-faq')) import('./blocks/faq');
 });
 
 /*--- NOT USED ---*/
