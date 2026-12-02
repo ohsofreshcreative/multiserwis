@@ -57,7 +57,7 @@ if ($q->have_posts()) { $q->the_post(); $featured_post = get_post(); wp_reset_po
 					Nasze kantory są nadzorowane przez Narodowy Bank Polski
 				</p>
 			</div>
-			<div class="__calc relative z-20 self-center w-full max-w-md ml-auto bg-background backdrop-blur p-6 md:p-8 rounded-2xl shadow-xl"
+			<div class="__calc relative z-20 self-center w-full max-w-md ml-auto bg-background backdrop-blur p-6 md:p-8 rounded-2xl shadow-xl hidden"
 				x-data='msCurrencyCalc(@json($locations))'>
 				<h5 class="mb-2">Kalkulator wymiany</h5>
 				@if(empty($locations))
